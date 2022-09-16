@@ -1,6 +1,7 @@
 # Welcome to our first Improvement Bounty 🎉
 
 Note: The assets in scope for improvement bounty would include Advice of EigenTx, any new function requirements related to EgienTx, etc.
+
 Please [submit your entries as issues of this project](https://github.com/eigenphi/Improvement-Bounty/issues) for improvements.
 
 # Duration
