@@ -1,4 +1,4 @@
-Welcome to the Improvement-Bounty wiki!
+Welcome to the Improvement-Bounty!
 
 To show some appreciation for external and internal contributions, EigenPhi maintains a **Bug and Improvement Bounty Program** that designed to reward responsible disclosure of qualifying bugs and improvements regarding our new tool “**EigenTx**”. EigenTx is a public-facing data visualization tool on various chains, which aims to help understand the details of any on-chain transactions, whether straightforward or complex. 
 
